@@ -29,6 +29,8 @@ body {
     font-size: 25px;
     font-weight: 800;
     letter-spacing: -1px;
+    text-decoration: none;
+    color: inherit;
 }
 
 .logo span {
@@ -166,6 +168,8 @@ nav a:hover {
 .section-heading h2 {
     font-size: 34px;
     letter-spacing: -1px;
+    text-decoration: none;
+    color: inherit;
     margin-bottom: 12px;
 }
 
