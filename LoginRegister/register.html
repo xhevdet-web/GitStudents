@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Create your MyWebsite account.">
+    <title>Register | MyWebsite.</title>
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="auth-page">
+    <header class="header">
+        <div class="container">
+            <a href="../index.html" class="logo">MyWebsite.</a>
+
+            <nav class="navigation" aria-label="Main navigation">
+                <ul class="nav-links">
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="../aboutUs/index.html">About Us</a></li>
+                    <li><a href="../ContactUs/index.html">Contact Us</a></li>
+                    <li><a href="../FAQ/index.html">FAQ</a></li>
+                </ul>
+            </nav>
+
+            <div class="auth">
+                <a href="../LoginRegister/index.html" class="auth-button">Login / Register</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="auth-main auth-main-register">
+        <section class="auth-card" aria-labelledby="register-title">
+            <p class="auth-eyebrow">Get started</p>
+            <h1 id="register-title">Create your account</h1>
+            <p class="auth-intro">Enter your details to register.</p>
+
+            <form class="auth-form" action="" method="post">
+                <div class="form-field">
+                    <label for="full-name">Full name</label>
+                    <input
+                        id="full-name"
+                        name="full_name"
+                        type="text"
+                        autocomplete="name"
+                        placeholder="First and last name"
+                        minlength="2"
+                        required>
+                </div>
+
+                <div class="form-field">
+                    <label for="register-email">Email address</label>
+                    <input
+                        id="register-email"
+                        name="email"
+                        type="email"
+                        autocomplete="email"
+                        placeholder="name@example.com"
+                        required>
+                </div>
+
+                <div class="form-field">
+                    <label for="username">Username</label>
+                    <input
+                        id="username"
+                        name="username"
+                        type="text"
+                        autocomplete="username"
+                        placeholder="At least 3 characters"
+                        pattern="[A-Za-z0-9_.-]{3,24}"
+                        title="Use 3–24 letters, numbers, periods, hyphens, or underscores."
+                        minlength="3"
+                        maxlength="24"
+                        required>
+                </div>
+
+                <div class="form-field">
+                    <label for="register-password">Password</label>
+                    <input
+                        id="register-password"
+                        name="password"
+                        type="password"
+                        autocomplete="new-password"
+                        placeholder="At least 8 characters"
+                        minlength="8"
+                        required>
+                </div>
+
+                <div class="form-field">
+                    <label for="confirm-password">Confirm password</label>
+                    <input
+                        id="confirm-password"
+                        name="confirm_password"
+                        type="password"
+                        autocomplete="new-password"
+                        placeholder="Enter your password again"
+                        minlength="8"
+                        required>
+                </div>
+
+                <label class="checkbox-label terms-label" for="accept-terms">
+                    <input id="accept-terms" name="terms" type="checkbox" required>
+                    <span>I agree to the terms and conditions.</span>
+                </label>
+
+                <button class="form-submit" type="submit">Create account</button>
+            </form>
+
+            <p class="auth-switch">
+                Already have an account?
+                <a class="text-link" href="index.html">Log in</a>
+            </p>
+        </section>
+    </main>
+</body>
+
+</html>
