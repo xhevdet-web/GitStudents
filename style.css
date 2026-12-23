@@ -1,3 +1,4 @@
+
 /* Reset */
 
 * {
@@ -19,6 +20,7 @@ ul {
     list-style: none;
 }
 
+
 /* Header */
 
 .header {
@@ -27,6 +29,7 @@ ul {
     border-bottom: 1px solid #e5e7eb;
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
 }
+
 
 /* Container */
 
@@ -41,6 +44,7 @@ ul {
     justify-content: space-between;
 }
 
+
 /* Logo */
 
 .logo {
@@ -49,6 +53,7 @@ ul {
     color: #2563eb;
     letter-spacing: -1px;
 }
+
 
 /* Navigation */
 
@@ -69,6 +74,7 @@ ul {
     color: #2563eb;
 }
 
+
 /* Login / Register */
 
 .auth-button {
@@ -85,6 +91,94 @@ ul {
 .auth-button:hover {
     background-color: #1d4ed8;
 }
+
+
+/* About Us */
+
+.about {
+    padding: 80px 40px;
+}
+
+.about-container {
+    max-width: 1200px;
+    margin: 0 auto;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+.about-text {
+    flex: 1;
+}
+
+.about-text h1 {
+    font-size: 36px;
+    color: #2563eb;
+    margin-bottom: 25px;
+}
+
+.about-text p {
+    font-size: 16px;
+    color: #374151;
+    line-height: 1.8;
+    margin-bottom: 18px;
+}
+
+
+/* About Image */
+
+.about-image {
+    flex: 1;
+}
+
+.about-image img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+
+/* Our Mission */
+
+.mission {
+    background-color: #ffffff;
+    padding: 60px 40px;
+    text-align: center;
+    border-top: 1px solid #e5e7eb;
+}
+
+.mission h2 {
+    font-size: 28px;
+    color: #2563eb;
+    margin-bottom: 20px;
+}
+
+.mission p {
+    max-width: 750px;
+    margin: 0 auto;
+    font-size: 16px;
+    color: #374151;
+    line-height: 1.8;
+}
+
+
+/* Footer */
+
+.footer {
+    background-color: #ffffff;
+    border-top: 1px solid #e5e7eb;
+    padding: 25px;
+    text-align: center;
+}
+
+.footer p {
+    font-size: 14px;
+    color: #374151;
+}
+
 
 /* Responsive */
 
@@ -108,6 +202,27 @@ ul {
 
     .auth-button {
         padding: 12px 20px;
+    }
+
+    .about {
+        padding: 50px 20px;
+    }
+
+    .about-container {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .about-text h1 {
+        font-size: 30px;
+    }
+
+    .about-image img {
+        height: 250px;
+    }
+
+    .mission {
+        padding: 40px 20px;
     }
 
 }
