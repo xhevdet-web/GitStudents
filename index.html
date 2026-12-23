@@ -1,62 +1,273 @@
+
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Website</title>
+    <title>FAQ Library</title>
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-    <header class="header">
+<!-- NAVBAR -->
+<header class="navbar">
+    <div class="logo">FAQ<span>Library.</span></div>
 
-        <div class="container">
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#categories">Categories</a>
+        <a href="#faq">Questions</a>
+        <a href="#library">Library</a>
+    </nav>
 
-            <!-- Logo -->
-            <a href="index.html" class="logo">
-                MyWebsite.
-            </a>
+    <a href="#faq" class="nav-button">Explore FAQs</a>
+</header>
 
-            <!-- Navigation -->
-            <nav class="navigation">
+<!-- HERO -->
+<section class="hero" id="home">
+    <div class="hero-content">
+        <span class="tag">KNOWLEDGE CENTER</span>
 
-                <ul class="nav-links">
+        <h1>Find the answers<br>you <span>are looking for.</span></h1>
 
-                    <li>
-                        <a href="Home/index.html">Home</a>
-                    </li>
+        <p>
+            Welcome to our FAQ Library. Explore useful information,
+            discover answers and find solutions to your questions.
+        </p>
 
-                    <li>
-                        <a href="About Us/index.html">About Us</a>
-                    </li>
-
-                    <li>
-                        <a href="ContactUs/index.html">Contact Us</a>
-                    </li>
-
-                    <li>
-                        <a href="FAQ/index.html">FAQ</a>
-                    </li>
-
-                </ul>
-
-            </nav>
-
-            <!-- Authentication -->
-            <div class="auth">
-
-                <a href="LoginRegister/index.html" class="auth-button">
-                    Login / Register
-                </a>
-
-            </div>
-
+        <div class="search-box">
+            <span>⌕</span>
+            <input type="text" placeholder="Search for a question...">
+            <button>Search</button>
         </div>
 
-    </header>
+        <div class="hero-info">
+            <span>✦ Easy to explore</span>
+            <span>✦ Organized information</span>
+            <span>✦ Quick answers</span>
+        </div>
+    </div>
+</section>
+
+<!-- CATEGORIES -->
+<section class="categories" id="categories">
+    <div class="section-heading">
+        <span class="tag">EXPLORE</span>
+        <h2>Browse by category</h2>
+        <p>Find information organized into different topics.</p>
+    </div>
+
+    <div class="category-grid">
+
+        <div class="category-card">
+            <div class="category-icon">👤</div>
+            <h3>Account</h3>
+            <p>Account settings and personal information.</p>
+            <span>04 Articles →</span>
+        </div>
+
+        <div class="category-card">
+            <div class="category-icon">💳</div>
+            <h3>Payments</h3>
+            <p>Billing, payment methods and transactions.</p>
+            <span>04 Articles →</span>
+        </div>
+
+        <div class="category-card">
+            <div class="category-icon">⚙️</div>
+            <h3>Technical Support</h3>
+            <p>Technical problems and troubleshooting.</p>
+            <span>04 Articles →</span>
+        </div>
+
+        <div class="category-card">
+            <div class="category-icon">🔒</div>
+            <h3>Security</h3>
+            <p>Privacy, security and account protection.</p>
+            <span>04 Articles →</span>
+        </div>
+
+    </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq-section" id="faq">
+    <div class="section-heading">
+        <span class="tag">HELP CENTER</span>
+        <h2>Frequently Asked Questions</h2>
+        <p>Here are some answers to common questions.</p>
+    </div>
+
+    <div class="faq-container">
+
+        <div class="faq-item">
+            <h3>How do I create an account?</h3>
+            <p>Click on the sign-up button, enter your information and follow the registration instructions.</p>
+        </div>
+
+        <div class="faq-item">
+            <h3>How can I reset my password?</h3>
+            <p>Go to the login page, select Forgot Password and follow the instructions sent to your email.</p>
+        </div>
+
+        <div class="faq-item">
+            <h3>How can I update my personal information?</h3>
+            <p>Open your account settings and edit the information you want to change.</p>
+        </div>
+
+        <div class="faq-item">
+            <h3>What payment methods are accepted?</h3>
+            <p>Available payment methods depend on the service. Check the payment section for supported options.</p>
+        </div>
+
+        <div class="faq-item">
+            <h3>How can I contact customer support?</h3>
+            <p>You can contact our support team through the contact page or by sending an email.</p>
+        </div>
+
+        <div class="faq-item">
+            <h3>Is my personal information secure?</h3>
+            <p>We take privacy seriously and use security measures to protect personal information.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- LIBRARY -->
+<section class="library-section" id="library">
+
+    <div class="section-heading">
+        <span class="tag">OUR KNOWLEDGE BASE</span>
+        <h2>Explore Our Library</h2>
+        <p>Discover guides, tutorials and useful resources.</p>
+    </div>
+
+    <div class="library-grid">
+
+        <article class="library-card">
+            <div class="library-top">
+                <span class="library-icon">🌐</span>
+                <span class="library-label">HTML</span>
+            </div>
+            <h3>HTML Fundamentals</h3>
+            <p>Learn the basics of HTML, page structure and essential elements.</p>
+            <div class="library-meta">
+                <span>📖 Beginner</span>
+                <span>5 min read</span>
+            </div>
+            <a href="#">Read Guide →</a>
+        </article>
+
+        <article class="library-card">
+            <div class="library-top">
+                <span class="library-icon">🎨</span>
+                <span class="library-label">CSS</span>
+            </div>
+            <h3>CSS Styling Guide</h3>
+            <p>Understand colors, typography, layouts and responsive design.</p>
+            <div class="library-meta">
+                <span>📖 Beginner</span>
+                <span>8 min read</span>
+            </div>
+            <a href="#">Read Guide →</a>
+        </article>
+
+        <article class="library-card">
+            <div class="library-top">
+                <span class="library-icon">💻</span>
+                <span class="library-label">Development</span>
+            </div>
+            <h3>Web Development</h3>
+            <p>Explore the essential concepts behind modern website development.</p>
+            <div class="library-meta">
+                <span>📖 Intermediate</span>
+                <span>10 min read</span>
+            </div>
+            <a href="#">Read Guide →</a>
+        </article>
+
+        <article class="library-card">
+            <div class="library-top">
+                <span class="library-icon">📱</span>
+                <span class="library-label">Responsive</span>
+            </div>
+            <h3>Responsive Design</h3>
+            <p>Make your websites look beautiful on mobile, tablet and desktop.</p>
+            <div class="library-meta">
+                <span>📖 Intermediate</span>
+                <span>7 min read</span>
+            </div>
+            <a href="#">Read Guide →</a>
+        </article>
+
+        <article class="library-card">
+            <div class="library-top">
+                <span class="library-icon">🔐</span>
+                <span class="library-label">Security</span>
+            </div>
+            <h3>Website Security</h3>
+            <p>Discover important principles for protecting websites and data.</p>
+            <div class="library-meta">
+                <span>📖 Advanced</span>
+                <span>12 min read</span>
+            </div>
+            <a href="#">Read Guide →</a>
+        </article>
+
+        <article class="library-card">
+            <div class="library-top">
+                <span class="library-icon">🚀</span>
+                <span class="library-label">Performance</span>
+            </div>
+            <h3>Website Optimization</h3>
+            <p>Learn how to improve website speed and user experience.</p>
+            <div class="library-meta">
+                <span>📖 Intermediate</span>
+                <span>9 min read</span>
+            </div>
+            <a href="#">Read Guide →</a>
+        </article>
+
+    </div>
+</section>
+
+<!-- STATISTICS -->
+<section class="stats-section">
+
+    <div class="stat-box">
+        <h2>50+</h2>
+        <p>Knowledge Articles</p>
+    </div>
+
+    <div class="stat-box">
+        <h2>12+</h2>
+        <p>Categories</p>
+    </div>
+
+    <div class="stat-box">
+        <h2>100%</h2>
+        <p>Free Resources</p>
+    </div>
+
+    <div class="stat-box">
+        <h2>24/7</h2>
+        <p>Available Access</p>
+    </div>
+
+</section>
+
+<!-- CONTACT -->
+<section class="contact">
+    <h2>Still have questions?</h2>
+    <p>Can't find the answer you're looking for? Get in touch with our team.</p>
+    <a href="mailto:support@example.com">Contact Support →</a>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <div class="logo">FAQ<span>Library.</span></div>
+    <p>© 2026 FAQ Library. All rights reserved.</p>
+</footer>
 
 </body>
-
 </html>
